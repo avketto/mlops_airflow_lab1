@@ -1,0 +1,7 @@
+airflow_home/logs/
+airflow_home/airflow.db
+
+__pycache__/
+*.pyc
+
+.vscode/
